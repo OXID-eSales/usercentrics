@@ -28,6 +28,7 @@ class ViewConfigTest extends UnitTestCase
             ['getService']
         );
         $viewConfig
+            ->expects($this->once())
             ->method('getService')
             ->with(ModuleSettingsInterface::class)
             ->willReturn($settingsStub);
@@ -47,6 +48,7 @@ class ViewConfigTest extends UnitTestCase
             ['getService']
         );
         $viewConfig
+            ->expects($this->once())
             ->method('getService')
             ->with(IntegrationScriptInterface::class)
             ->willReturn($script);
