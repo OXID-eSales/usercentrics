@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - Update module to work with OXID eShop 7.7
 - Database migrations run with `vendor/bin/oe-console oe:database:migrate` instead of the doctrine migration wrapper
+- Upgraded the test suite to PHPUnit 13.4
 
 ### Removed
 - Support for PHP 8.3
