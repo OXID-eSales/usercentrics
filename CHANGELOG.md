@@ -4,6 +4,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.5.0] - unreleased
+
+### Added
+- Support for PHP 8.6
+
+### Changed
+- Update module to work with OXID eShop 7.7
+- Database migrations run with `vendor/bin/oe-console oe:database:migrate` instead of the doctrine migration wrapper
+
+### Removed
+- Support for PHP 8.3
+
 ## [3.4.0] - 2026-10-08
 
 ### Changed
@@ -157,6 +169,7 @@ type to ``string[]`` for:
 - Module provides a possibility to turn on "Smart data protection" function provided by UserCentrics.
 - Possibility to configure any javascript included with oxscript tag to usercentrics service, and allow client to manipulate (turn it on/off) by Usercentrics data protection panel.
 
+[3.5.0]: https://github.com/OXID-eSales/usercentrics/compare/v3.4.0...b-7.7.x
 [3.4.0]: https://github.com/OXID-eSales/usercentrics/compare/v3.3.0...v3.4.0
 [3.3.0]: https://github.com/OXID-eSales/usercentrics/compare/v3.2.1...v3.3.0
 [3.2.1]: https://github.com/OXID-eSales/usercentrics/compare/v3.2.0...v3.2.1

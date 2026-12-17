@@ -37,7 +37,7 @@ $aModule = [
                  '
     ],
     'thumbnail'   => 'logo.png',
-    'version' => '3.4.0',
+    'version' => '3.5.0',
     'author' => 'OXID Professional Services',
     'events' => [],
 

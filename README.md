@@ -6,7 +6,8 @@ This module provides the [Usercentrics](https://usercentrics.com/de/preise/?part
 
 ## Branch Compatibility
 
-* b-7.6.x branch for b-7.6.x shop compilation branches
+* b-7.7.x branch for b-7.7.x shop compilation branches
+* b-7.6.x branch and v3.4.0 for b-7.6.x shop compilation branches
 * b-7.5.x branch and v3.3.0 for b-7.5.x shop compilation branches
 * b-7.4.x branch and v3.2.1 for b-7.4.x shop compilation branches
 * b-7.3.x branch and v3.1.0 for b-7.3.x shop compilation branches
@@ -24,6 +25,8 @@ This module provides the [Usercentrics](https://usercentrics.com/de/preise/?part
 In order to install the module via composer, run one of the following commands
 on commandline in your shop base directory (where the shop's composer.json file resides).
 
+* **composer require oxid-professional-services/usercentrics:^3.5.0** to install the released version compatible with OXID eShop 7.7.x compilations
+* **composer require oxid-professional-services/usercentrics:^3.4.0** to install the released version compatible with OXID eShop 7.6.x compilations
 * **composer require oxid-professional-services/usercentrics:^3.3.0** to install the released version compatible with OXID eShop 7.5.x compilations
 * **composer require oxid-professional-services/usercentrics:^3.2.0** to install the released version compatible with OXID eShop 7.4.x compilations
 * **composer require oxid-professional-services/usercentrics:^3.1.0** to install the released version compatible with OXID eShop 7.3.x compilations
@@ -43,7 +46,7 @@ In case of different environment usage, please adjust by your own needs.
 ### Development installation on OXID eShop SDK
 
 The installation instructions below are shown for the current [SDK](https://github.com/OXID-eSales/docker-eshop-sdk)
-for shop 7.6. Make sure your system meets the requirements of the SDK.
+for shop 7.7. Make sure your system meets the requirements of the SDK.
 
 0. Ensure all docker containers are down to avoid port conflicts
 
@@ -54,7 +57,7 @@ echo MyProject && git clone https://github.com/OXID-eSales/docker-eshop-sdk.git 
 
 2. Clone the repository to the source directory
 ```shell
-git clone --recurse-submodules https://github.com/OXID-eSales/usercentrics.git --branch=b-7.6.x ./source
+git clone --recurse-submodules https://github.com/OXID-eSales/usercentrics.git --branch=b-7.7.x ./source
 ```
 
 3. Run the recipe to setup the development environment, you can decide which shop edition to install. Omitting the flag installs EE.
